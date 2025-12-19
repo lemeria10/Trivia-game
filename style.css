@@ -1,0 +1,62 @@
+/* General body styles */
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 50px;
+  background-color: #f0f0f0;
+}
+
+/* Header */
+h1 {
+  color: #333;
+}
+
+/* Question */
+#question {
+  margin: 20px 0;
+  font-size: 1.2em;
+}
+
+/* Answer buttons */
+.answer-btn {
+  display: block;
+  margin: 10px auto;
+  padding: 10px 20px;
+  cursor: pointer;
+  border: 1px solid #333;
+  border-radius: 5px;
+  background-color: #fff;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Correct answer style */
+.answer-btn.correct {
+  background-color: #4caf50;
+  color: #fff;
+}
+
+/* Wrong answer style */
+.answer-btn.wrong {
+  background-color: #f44336;
+  color: #fff;
+}
+
+/* Feedback message */
+#feedback {
+  margin: 20px 0;
+  font-weight: bold;
+  min-height: 24px; /* keeps layout consistent */
+}
+
+/* Timer and score */
+#timer, #score {
+  margin: 10px 0;
+  font-size: 1.2em;
+}
+
+/* Start button */
+#start-btn {
+  padding: 10px 20px;
+  font-size: 1em;
+  cursor: pointer;
+}
